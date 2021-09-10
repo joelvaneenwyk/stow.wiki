@@ -3,3 +3,7 @@
 ## "I can't find file `texinfo.tex'"
 
 This means that one of the TeX tools is unable to find `texinfo.tex` so it fails. There is not one answer for this issue as it depends on the tools being used. Most tools read TEXINPUTS environment variable and try to find it there. Some tools, however, like pdf2tex do not use that environment variable on Windows so that solution does not work. In those cases, you can specify a local path using dot-slash `./` in the `\input` references to fix them.
+
+## "texinfo.tex appears to be broken"
+
+This one can happen when running `texi2dvi` when not using the `--expand` option. It generates a simple texi file and attempt to generate a document from it. However, if dot `.` is not in your `PATH` then this will fail.
