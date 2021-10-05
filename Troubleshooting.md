@@ -13,3 +13,10 @@ Useful resources:
 ## "texinfo.tex appears to be broken"
 
 This one can happen when running `texi2dvi` when not using the `--expand` option. It generates a simple texi file and attempt to generate a document from it. However, if dot `.` is not in your `PATH` then this will fail.
+
+## Resources
+
+* [Texinfo (automake)](https://www.gnu.org/software/automake/manual/html_node/Texinfo.html)
+* [VPATH Builds (automake)](https://www.gnu.org/software/automake/manual/html_node/VPATH-Builds.html)
+* [Checking the Distribution (automake)](https://www.gnu.org/software/automake/manual/html_node/Checking-the-Distribution.html)
+* [DESTDIR (GNU Coding Standards)](https://www.gnu.org/prep/standards/html_node/DESTDIR.html)
