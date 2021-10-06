@@ -14,6 +14,11 @@ Useful resources:
 
 This one can happen when running `texi2dvi` when not using the `--expand` option. It generates a simple texi file and attempt to generate a document from it. However, if dot `.` is not in your `PATH` then this will fail.
 
+It seems overall this is more complicated than it appears. Few potential complications:
+
+1. If you try to use a Windows install of TeX Live from MSYS2, there will potentially be a mix of path separators either ';' or ':' depending on existence of COMSPEC. This means mixing installations is a **really bad idea**.
+2. TEXINPUTS needs to have `.` (dot) in the list to search local paths, but `texi2dvi` converts all paths to absolute paths on start. This makes it problematic and you need to store the dot in a variable to prevent it from getting expanded before hand.
+
 ## Resources
 
 * [Texinfo (automake)](https://www.gnu.org/software/automake/manual/html_node/Texinfo.html)
